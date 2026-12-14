@@ -37,6 +37,27 @@
   </url>
 
   <url>
+    <loc>https://medievaltype.com/medieval-text-generator/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://medievaltype.com/medieval-alphabet/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://medievaltype.com/old-english-font-generator/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
     <loc>https://medievaltype.com/about/</loc>
     <lastmod>2026-09-16</lastmod>
     <changefreq>yearly</changefreq>

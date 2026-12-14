@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medieval Text Generator — Copy &amp; Paste Blackletter &amp; Uncial</title>
+<meta name="description" content="Turn Latin mottos into Textura, Rotunda and Uncial-style Unicode. Live preview, one-click copy for chapter titles, certificates and RPG props. Free, no signup.">
+<link rel="canonical" href="https://medievaltype.com/medieval-text-generator/">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="icon" href="/assets/logo-mark.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MedievalType">
+<meta property="og:url" content="https://medievaltype.com/medieval-text-generator/">
+<meta property="og:title" content="Medieval Text Generator — Copy &amp; Paste Blackletter &amp; Uncial">
+<meta property="og:description" content="Turn Latin mottos into Textura, Rotunda and Uncial-style Unicode. Live preview, one-click copy for chapter titles, certificates and RPG props. Free, no signup.">
+<meta property="og:image" content="https://medievaltype.com/og/default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://medievaltype.com/og/default.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/medieval-text-generator/tool.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebApplication","name":"Medieval Text Generator","url":"https://medievaltype.com/medieval-text-generator/","description":"Turn Latin mottos into Textura, Rotunda and Uncial-style Unicode. Live preview, one-click copy for chapter titles, certificates and RPG props. Free, no signup.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this a real Uncial or Textura font?","acceptedAnswer":{"@type":"Answer","text":"No. Unicode provides math-style Fraktur and Script alphabets as pasteable stand-ins, not historical facsimiles. For installable blackletter, use Medieval Font Downloads."}},{"@type":"Question","name":"How is this different from the Gothic Text Generator?","acceptedAnswer":{"@type":"Answer","text":"Fraktur output overlaps, but this page is framed for Latin titles and script names (Textura, Rotunda, Uncial). Gothic text targets gaming and social blackletter paste."}},{"@type":"Question","name":"Why do some letters look inconsistent?","acceptedAnswer":{"@type":"Answer","text":"Several Mathematical Fraktur and Script capitals come from older Letterlike Symbols, so a few letters can look different from neighbors — a Unicode limitation."}},{"@type":"Question","name":"Which style is safest on phones?","acceptedAnswer":{"@type":"Answer","text":"Use the Safe style (Bold Sans with digits) for the fewest missing-glyph boxes on older devices."}},{"@type":"Question","name":"Can I use this commercially?","acceptedAnswer":{"@type":"Answer","text":"The generator is free. Unicode paste has no license. Real fonts in print follow each SIL OFL pack on the downloads page."}},{"@type":"Question","name":"What is the character limit?","acceptedAnswer":{"@type":"Answer","text":"500 characters — suited to mottos and title lines, not body copy."}},{"@type":"Question","name":"Can I download the lettering as a PNG?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use Download PNG under the preview. It exports the current line as an image. For installable type, use font downloads."}}]}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/"><img src="/assets/logo-mark.png" width="36" height="36" alt="">MedievalType</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="/gothic-font-generator/">Gothic Font</a>
+    <a href="/gothic-text-generator/">Gothic Text</a>
+    <a href="/medieval-text-generator/">Medieval Text</a>
+    <a href="/medieval-font-generator/">Medieval Generator</a>
+    <a href="/medieval-fonts/">Font Downloads</a>
+  </nav>
+</header>
+<main>
+
+<div class="wrap">
+<h1>Medieval Text Generator</h1>
+<p class="sub">Copy-paste Textura, Rotunda and Uncial-style Unicode for chapter titles, Latin mottos and period props. Unicode approximations only — not installable fonts. No signup.</p>
+<div data-gf-tool="medieval-text-generator">  <div class="gt-tool">
+    <div class="style-chips" id="chips" role="tablist" aria-label="Medieval quick styles"></div>
+    <div class="tool">
+      <input type="text" id="src" value="Vita Brevis" maxlength="500" autocomplete="off" aria-label="Type your text">
+      <div class="main-preview" id="mainOut" aria-live="polite">Vita Brevis</div>
+      <div class="gt-actions">
+        <button class="btn" id="copyMain" type="button">Copy current</button>
+        <button class="btn ghost" id="dlPng" type="button">Download PNG</button>
+        <button class="btn ghost" id="ornToggle" type="button" aria-pressed="false">Ornaments</button>
+        <span class="hint" id="ornHint">Off</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="list compact" id="list" role="listbox" aria-label="Medieval styles"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied</div></div>
+<div class="unicode-note"><strong>Unicode is not a manuscript alphabet.</strong> True Uncial, Insular and Textura shapes live in historical fonts and hand copy. This tool maps your Latin letters to the closest Mathematical Alphanumeric Symbols so you can paste into apps and messages — labels on the chips describe the <em>mood</em>, not a paleographic match.</div><p><a id="when"></a></p>
+<h2>When to use this vs Gothic text</h2>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use this page</th>
+<th>Use <a href="/gothic-text-generator/">Gothic Text Generator</a></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chapter titles, Latin mottos, LARP handouts</td>
+<td>Medieval styles (Textura / Uncial labels)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Metal tags, gaming IDs, edgy social bios</td>
+<td>—</td>
+<td>Gothic, Bold Fraktur, Metal</td>
+</tr>
+<tr>
+<td>Installable blackletter for print</td>
+<td><a href="/medieval-font-generator/">Medieval Font Generator</a> or <a href="/medieval-fonts/">downloads</a></td>
+<td>Same catalog</td>
+</tr>
+</tbody></table>
+<p><strong>Gothic text</strong> on MedievalType is tuned for high-contrast blackletter paste in games and social apps. <strong>Medieval text</strong> here frames the same Unicode machinery for period-flavored titles — certificates, RPG sheets, invitation lines — without pretending Unicode encodes every historical hand.</p>
+<p><a id="scripts"></a></p>
+<h2>Uncial vs Textura vs Rotunda</h2>
+<p>These are manuscript and print traditions, not separate Unicode blocks:</p>
+<table>
+<thead>
+<tr>
+<th>Tradition</th>
+<th>Historical shape</th>
+<th>This generator maps to</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Textura</strong></td>
+<td>Tall, angular Gothic book hand; dense vertical strokes</td>
+<td>Mathematical Fraktur (Textura chip)</td>
+</tr>
+<tr>
+<td><strong>Rotunda</strong></td>
+<td>Rounder southern European blackletter; softer bowls</td>
+<td>Bold Mathematical Fraktur (Rotunda chip)</td>
+</tr>
+<tr>
+<td><strong>Uncial</strong></td>
+<td>Rounded majuscule scripts (Insular and Continental)</td>
+<td>Mathematical Script (Uncial chip)</td>
+</tr>
+<tr>
+<td><strong>Insular</strong></td>
+<td>Insular minuscule and display cousins</td>
+<td>Bold Mathematical Script (Insular chip)</td>
+</tr>
+</tbody></table>
+<p>For letter-by-letter background — thorn (þ), eth (ð), wynn (ƿ), and code points — see <a href="/medieval-alphabet/">Medieval alphabet reference</a>. If the look you are after is the one catalogs sell as <strong>Old English</strong> (diplomas, jerseys, tattoo flashes), that label points at installable blackletter rather than another Unicode palette — see <a href="/old-english-font-generator/">what Old English means in font catalogs</a>.</p>
+<p><a id="mottos"></a></p>
+<h2>Latin motto examples</h2>
+<p>Short phrases read best. Type or paste, pick a style, copy:</p>
+<table>
+<thead>
+<tr>
+<th>Latin</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>Vita brevis</em></td>
+<td>Chapter epigraph, memorial line</td>
+</tr>
+<tr>
+<td><em>Ars longa, vita brevis</em></td>
+<td>Workshop / craft guild tone</td>
+</tr>
+<tr>
+<td><em>Per aspera ad astra</em></td>
+<td>Quest reward, certificate footer</td>
+</tr>
+<tr>
+<td><em>Memento mori</em></td>
+<td>Dark fantasy chapter title</td>
+</tr>
+<tr>
+<td><em>Ad astra per aspera</em></td>
+<td>House motto mockup</td>
+</tr>
+</tbody></table>
+<p>Use <strong>Safe</strong> when you need digits in a date or regnal number — most Fraktur/Script styles leave 0–9 unchanged.</p>
+<p><a id="alphabet"></a></p>
+<h2>Medieval A–Z grids</h2>
+<p>Copy individual capitals. These are the same characters the generator outputs — not TTF files.</p>
+<p class="hint" style="margin:0 0 4px">Textura (Fraktur Unicode)</p>
+<div class="alpha-grid" id="alphaTextura" aria-label="Textura Fraktur alphabet"></div><p class="hint" style="margin:12px 0 4px">Uncial (Script Unicode)</p>
+<div class="alpha-grid" id="alphaUncial" aria-label="Uncial Script alphabet"></div><blockquote>
+<p>Digits have no Fraktur or Uncial numerals in Unicode. Only the <strong>Safe</strong> style remaps 0–9.</p>
+</blockquote>
+<p><a id="faq"></a></p>
+<h2>Frequently Asked Questions</h2>
+<details><summary>Is this a real Uncial or Textura font?</summary><p>No. Unicode offers math-style Fraktur, Script, and related alphabets — useful stand-ins for paste, not historical facsimiles. For real type, use <a href="/medieval-fonts/">Medieval Font Downloads</a>.</p>
+</details><details><summary>How is this different from the Gothic Text Generator?</summary><p>Same underlying characters for Fraktur styles, but different labels and page copy: medieval focuses on Latin titles and script names (Textura, Rotunda, Uncial). Gothic text targets gaming and social blackletter paste.</p>
+</details><details><summary>Why do some letters look inconsistent?</summary><p>Several capitals in Mathematical Fraktur and Script come from older Letterlike Symbols blocks, so C, H, I, R, Z (and a few others) can differ from neighbors. That is a Unicode quirk, not a bug in your paste.</p>
+</details><details><summary>Which style is safest on phones?</summary><p>Choose <strong>Safe</strong> (Bold Sans with digits). Script and Fraktur styles are medium compatibility; test before locking a LARP prop or invite text.</p>
+</details><details><summary>Can I use this commercially?</summary><p>The tool is free. Unicode text has no license. If you embed real fonts in print work, follow each OFL pack on the <a href="/medieval-fonts/">downloads page</a>.</p>
+</details><details><summary>What is the character limit?</summary><p>500 characters — suited to mottos and title lines, not body copy.</p>
+</details><details><summary>Can I download the lettering as a PNG?</summary><p>Yes. Use Download PNG under the preview. It exports the current line as an image. For installable type, use font downloads.</p>
+</details><p><a id="related"></a></p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/gothic-text-generator/">Gothic Text Generator</a> — gaming and social blackletter paste</li>
+<li><a href="/medieval-fonts/">Medieval Font Downloads</a> — OFL blackletter TTF catalog</li>
+<li><a href="/medieval-font-generator/">Medieval Font Generator</a> — preview real faces for RPG and print</li>
+<li><a href="/medieval-alphabet/">Medieval alphabet (A–Z reference)</a> — Uncial, Insular, Textura and special letters</li>
+</ul>
+
+</div>
+
+
+</main>
+<footer class="site-footer">
+  <div class="footer-brand">MedievalType &middot; Free tools &middot; No signup &middot; Nothing uploaded</div>
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/gothic-font-generator/">Gothic Font</a>
+    <a href="/gothic-text-generator/">Gothic Text</a>
+    <a href="/medieval-text-generator/">Medieval Text</a>
+    <a href="/medieval-font-generator/">Medieval Generator</a>
+    <a href="/medieval-alphabet/">Alphabet</a>
+    <a href="/old-english-font-generator/">Old English</a>
+    <a href="/medieval-fonts/">Font Downloads</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+  </nav>
+  <div class="footer-meta">All downloadable fonts are SIL OFL 1.1 &mdash; free for commercial use &middot; <a href="https://github.com/eric4885/medievaltype.com" rel="noopener">GitHub &mdash; source &amp; font packages</a></div>
+</footer>
+<script src="/medieval-text-generator/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medieval Alphabet — Uncial, Textura A–Z Guide</title>
+<meta name="description" content="Compare Uncial, Insular and Textura hands, thorn/eth/wynn Unicode, and when to use generators vs real medieval fonts.">
+<link rel="canonical" href="https://medievaltype.com/medieval-alphabet/">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="icon" href="/assets/logo-mark.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MedievalType">
+<meta property="og:url" content="https://medievaltype.com/medieval-alphabet/">
+<meta property="og:title" content="Medieval Alphabet — Uncial, Textura A–Z Guide">
+<meta property="og:description" content="Compare Uncial, Insular and Textura hands, thorn/eth/wynn Unicode, and when to use generators vs real medieval fonts.">
+<meta property="og:image" content="https://medievaltype.com/og/default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://medievaltype.com/og/default.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Unicode include a real Uncial alphabet?","acceptedAnswer":{"@type":"Answer","text":"No complete historical Uncial A–Z. Generators map Latin letters to Mathematical Script and Fraktur blocks as approximations."}},{"@type":"Question","name":"What is the difference between Textura and Fraktur?","acceptedAnswer":{"@type":"Answer","text":"Textura is a manuscript blackletter style; Fraktur is a later print blackletter. For paste, both often use Mathematical Fraktur code points."}},{"@type":"Question","name":"How do I type thorn or eth?","acceptedAnswer":{"@type":"Answer","text":"Insert U+00FE (þ), U+00F0 (ð), or U+01BF (ƿ) directly; Fraktur converters do not transform them."}},{"@type":"Question","name":"Where can I copy medieval letters one at a time?","acceptedAnswer":{"@type":"Answer","text":"Use the A–Z grids on the Medieval Text Generator or Gothic Text Generator pages."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/"><img src="/assets/logo-mark.png" width="36" height="36" alt="">MedievalType</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="/gothic-font-generator/">Gothic Font</a>
+    <a href="/gothic-text-generator/">Gothic Text</a>
+    <a href="/medieval-text-generator/">Medieval Text</a>
+    <a href="/medieval-font-generator/">Medieval Generator</a>
+    <a href="/medieval-fonts/">Font Downloads</a>
+  </nav>
+</header>
+<main>
+
+<div class="wrap">
+<h1>Medieval Alphabet — Uncial, Insular &amp; Textura</h1>
+<p>A practical map between <strong>modern Latin letters</strong> and the <strong>historical hands</strong> people mean when they search “medieval alphabet” — plus what Unicode can actually paste today.</p>
+<p><a id="traditions"></a></p>
+<h2>Three traditions people conflate</h2>
+<table>
+<thead>
+<tr>
+<th>Hand</th>
+<th>Look</th>
+<th>Typical era / region</th>
+<th>Unicode paste today</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Textura</strong></td>
+<td>Tall, narrow, angular; “blackletter” book hand</td>
+<td>High/late Middle Ages, Northern Europe</td>
+<td>Mathematical Fraktur via <a href="/medieval-text-generator/">Medieval Text Generator</a> (Textura) or <a href="/gothic-text-generator/">Gothic Text Generator</a></td>
+</tr>
+<tr>
+<td><strong>Rotunda</strong></td>
+<td>Rounder bowls, less broken texture</td>
+<td>Southern Europe, liturgical books</td>
+<td>Bold Mathematical Fraktur (Rotunda chip on medieval generator)</td>
+</tr>
+<tr>
+<td><strong>Uncial</strong></td>
+<td>Rounded majuscules, open curves</td>
+<td>Late Roman → early medieval</td>
+<td>Mathematical Script (Uncial chip) — <strong>approximation only</strong></td>
+</tr>
+<tr>
+<td><strong>Insular</strong></td>
+<td>Pointed minuscule, mixed majuscule habits</td>
+<td>Ireland &amp; Britain</td>
+<td>Bold Mathematical Script (Insular chip) — <strong>approximation only</strong></td>
+</tr>
+</tbody></table>
+<p>Unicode does <strong>not</strong> encode a complete Insular or Uncial A–Z as a single alphabet. Generators remap A–Z to the nearest Mathematical Alphanumeric blocks and leave punctuation plain.</p>
+<p><a id="az"></a></p>
+<h2>A–Z: what you can copy-paste</h2>
+<p>For interactive grids (tap to copy each capital):</p>
+<ul>
+<li><strong>Textura / Fraktur capitals</strong> — use the Textura grid on <a href="/medieval-text-generator/#alphabet">Medieval Text Generator</a></li>
+<li><strong>Uncial-style Script capitals</strong> — use the Uncial grid on the same page</li>
+<li><strong>Classic Gothic Fraktur</strong> — <a href="/gothic-text-generator/#alphabet">Gothic Text Generator alphabet</a></li>
+</ul>
+<p>Installable A–Z for print lives in <a href="/medieval-fonts/">Medieval Font Downloads</a> — Unifraktur, Grenze Gotisch, MedievalSharp, and others ship full TTF coverage.</p>
+<p><a id="special"></a></p>
+<h2>Letters English lost (thorn, eth, wynn)</h2>
+<p>Old and Middle English used characters modern keyboards omit:</p>
+<table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Name</th>
+<th>Typical sound</th>
+<th>Unicode</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>þ / Þ</td>
+<td>Thorn</td>
+<td>“th” as in <em>thin</em></td>
+<td>U+00FE / U+00DE</td>
+<td>Still in Icelandic; paste as normal Latin, not Fraktur</td>
+</tr>
+<tr>
+<td>ð / Ð</td>
+<td>Eth</td>
+<td>“th” as in <em>this</em></td>
+<td>U+00F0 / U+00D0</td>
+<td>Icelandic, Faroese</td>
+</tr>
+<tr>
+<td>ƿ</td>
+<td>Wynn</td>
+<td>“w”</td>
+<td>U+01BF</td>
+<td>Runic-derived w in Old English</td>
+</tr>
+</tbody></table>
+<p>Fraktur and Script converters <strong>do not</strong> auto-transform thorn or eth — paste them as literal Unicode if your font supports them. For “Ye Olde” shop signs, note that “Ye” was often a printer’s <strong>þ</strong> misread as <strong>Y</strong>, not authentic spelling. Shoppers searching “Old English font” usually want a blackletter TTF, not these lost letters — see <a href="/old-english-font-generator/">Old English fonts vs historical letters</a>.</p>
+<p><a id="codepoints"></a></p>
+<h2>Code points worth knowing</h2>
+<p>Mathematical Alphanumeric Symbols (U+1D400–U+1D7FF) hold the Fraktur, Script, and Double-Struck sets generators use:</p>
+<ul>
+<li>Fraktur capitals: U+1D504–U+1D533 (with gaps filled from Letterlike Symbols)</li>
+<li>Fraktur lowercase: U+1D51E–U+1D537</li>
+<li>Bold Fraktur: U+1D56C–U+1D59F (lowercase U+1D586–U+1D59F)</li>
+<li>Script capitals: U+1D49C–U+1D4B5 (partial — many from Letterlike Symbols)</li>
+<li>Script lowercase: U+1D4B6–U+1D4CF</li>
+</ul>
+<p>Because those blocks were designed for mathematics, paleographers will not treat them as edition-quality Insular or Textura — they are <strong>convenient mocks</strong> for bios, props, and mock titles.</p>
+<p><a id="workflow"></a></p>
+<h2>When to use generators vs font files</h2>
+<table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Paste a motto into Discord, notes, or a bio</td>
+<td><a href="/gothic-text-generator/">Gothic</a> or <a href="/medieval-text-generator/">Medieval</a> text generator</td>
+</tr>
+<tr>
+<td>Set a certificate, invite, or RPG sheet in InDesign / Word</td>
+<td><a href="/medieval-font-generator/">Medieval Font Generator</a> → download TTF from <a href="/medieval-fonts/">catalog</a></td>
+</tr>
+<tr>
+<td>Learn which hand matches your search words</td>
+<td>This page</td>
+</tr>
+</tbody></table>
+<h2>Frequently Asked Questions</h2>
+<details><summary>Does Unicode include a real Uncial alphabet?</summary><p>No complete historical Uncial A–Z. Generators map Latin letters to Mathematical Script and Fraktur blocks as approximations.</p>
+</details><details><summary>What is the difference between Textura and Fraktur?</summary><p>Textura is a manuscript blackletter style; Fraktur is a later print blackletter. For paste, both often use Mathematical Fraktur code points.</p>
+</details><details><summary>How do I type thorn or eth?</summary><p>Insert U+00FE (þ), U+00F0 (ð), or U+01BF (ƿ) directly; Fraktur converters do not transform them.</p>
+</details><details><summary>Where can I copy medieval letters one at a time?</summary><p>Use the A–Z grids on the Medieval Text Generator or Gothic Text Generator pages.</p>
+</details><h2>Related</h2>
+<ul>
+<li><a href="/medieval-text-generator/">Medieval Text Generator</a> — Textura, Rotunda, Uncial-style paste</li>
+<li><a href="/gothic-text-generator/">Gothic Text Generator</a> — blackletter for tags and social</li>
+<li><a href="/medieval-font-generator/">Medieval Font Generator</a> — preview real OFL faces</li>
+<li><a href="/medieval-fonts/">Medieval Font Downloads</a> — full alphabet font files</li>
+</ul>
+
+</div>
+
+
+</main>
+<footer class="site-footer">
+  <div class="footer-brand">MedievalType &middot; Free tools &middot; No signup &middot; Nothing uploaded</div>
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="/gothic-font-generator/">Gothic Font</a>
+    <a href="/gothic-text-generator/">Gothic Text</a>
+    <a href="/medieval-text-generator/">Medieval Text</a>
+    <a href="/medieval-font-generator/">Medieval Generator</a>
+    <a href="/medieval-alphabet/">Alphabet</a>
+    <a href="/old-english-font-generator/">Old English</a>
+    <a href="/medieval-fonts/">Font Downloads</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+  </nav>
+  <div class="footer-meta">All downloadable fonts are SIL OFL 1.1 &mdash; free for commercial use &middot; <a href="https://github.com/eric4885/medievaltype.com" rel="noopener">GitHub &mdash; source &amp; font packages</a></div>
+</footer>
+</body>
+</html>
